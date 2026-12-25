@@ -1,0 +1,21 @@
+{
+  "upload_type": "dataset",
+  "title": "Indicator Tracking Form and Data Dictionary Template",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Generic aggregate reporting-field template and data dictionary with fictional labels. Contains no live form, real indicator codes, project questions, respondent data, or user roster.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "data dictionary",
+    "indicator tracking",
+    "form design",
+    "aggregate data",
+    "synthetic template"
+  ]
+}

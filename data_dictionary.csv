@@ -1,0 +1,9 @@
+field_name,label,type,required,description
+reporting_week,Reporting week,text,yes,Reporting period label for an aggregate submission
+fictional_site,Fictional site,select_one,yes,Demo site label with no real geographic reference
+service_area,Service area,select_one,yes,Generic programme category
+demo_measure,Demo measure,text,yes,Fictional measure label without a project code
+weekly_value,Weekly value,integer,yes,Non-negative aggregate value for the reporting period
+target_value,Target value,integer,no,Optional aggregate target used for progress summaries
+submitted,Submitted,boolean,yes,Whether a fictional report was received
+review_status,Review status,select_one,yes,Example data-quality review state
