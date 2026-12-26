@@ -9,7 +9,7 @@
     }
   ],
   "description": "Generic aggregate reporting-field template and data dictionary with fictional labels. Contains no live form, real indicator codes, project questions, respondent data, or user roster.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "keywords": [
     "data dictionary",
